@@ -280,7 +280,7 @@
 | **KnowEm** | Check 500+ social networks | [knowem.com](https://knowem.com/) |
 | **Namecheckup** | Social media username checker | [namecheckup.com](https://namecheckup.com/) |
 | **WhatsMyName** | Username enumeration | [whatsmyname.app](https://whatsmyname.app/) |
-| **UserSearch** | Find person by username | [usersearch.org](https://usersearch.org/) |
+| **UserSearch** | Username, email and phone research with integrated premium data. Some username checks need no account; full access requires an account; premium data is paid. | [usersearch.com](https://usersearch.com/) |
 | **CheckUsernames** | Check username availability | [checkusernames.com](https://checkusernames.com/) |
 | **Instant Username** | Live username search | [instantusername.com](https://instantusername.com/) |
 
